@@ -1,0 +1,55 @@
+**Functional Requirements**
+
+1. **User Authentication**  
+   - Users should be able to **sign up** and **log in** to the system.
+
+2. **Train Search & Availability**  
+   - Users can **search for trains** from **source (A) to destination (B)**.
+   - The system should **display available seats** for the selected train.
+
+3. **Seat Booking**  
+   - Users can **book a seat** on a selected train.
+   - The system should update the seat availability accordingly.
+
+4. **Ticket Management**  
+   - Users should be able to **fetch their booked tickets**.
+   - Each ticket contains details of **train, seat, source, destination, and travel date**.
+
+---
+
+**Low-Level Design (Entities)**
+
+### **User**
+- `String name` - Name of the user
+- `String hashedPassword` - Encrypted password for security
+- `List<Ticket> ticketsBooked` - List of tickets booked by the user
+- `String userId` - Unique identifier for the user
+
+### **Ticket**
+- `String ticketId` - Unique identifier for the ticket
+- `String userId` - User who booked the ticket
+- `String source` - Departure station
+- `String destination` - Arrival station
+- `DateTime dateOfTravel` - Travel date and time
+- `Train train` - Associated train details
+
+### **Train**
+- `String trainId` - Unique identifier for the train
+- `String trainNo` - Train number
+- `DateTime departureTime` - Scheduled departure time
+- `DateTime arrivalTime` - Scheduled arrival time
+- `List<List<Boolean>> seats` - Seat availability matrix
+
+---
+
+**User Booking Service**
+
+- `void loginUser(User user)` - Authenticate and log in a user
+- `void signUp(User user)` - Register a new user
+- `List<Ticket> fetchBookings(String userId)` - Retrieve bookings for a user
+- `Ticket bookSeat(String userId, String trainId, int row, int col)` - Book a seat in the train
+- `List<Train> searchTrains(String source, String destination, DateTime date)` - Fetch trains for a given route
+- `List<List<Boolean>> getAvailableSeats(String trainId)` - Fetch available seats for a train
+
+
+

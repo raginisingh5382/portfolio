@@ -1,0 +1,73 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+  background-color: #f0f0f0;
+}
+
+/* NavBar Styling */
+nav {
+  background-color: #333;
+  padding: 15px 0;
+  margin-bottom: 30px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Heading */
+h1 {
+  margin-bottom: 30px;
+  color: #444;
+}
+
+/* Buttons Styling */
+button {
+  padding: 15px 30px;
+  margin: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+#red {
+  background-color: red;
+  color: white;
+}
+
+#green {
+  background-color: green;
+  color: white;
+}
+
+#blue {
+  background-color: blue;
+  color: white;
+}
+
+#yellow {
+  background-color: gold;
+  color: black;
+}
